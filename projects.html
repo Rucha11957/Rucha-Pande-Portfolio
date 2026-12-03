@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfolio of Rucha Pande, Computer Technology graduate focused on Python, data analytics and AI/ML.">
+<meta property="og:title" content="Rucha Pande | Portfolio">
+<meta property="og:description" content="Python, data analytics and AI/ML projects.">
+<title>Projects | Rucha Pande</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress"></div>
+<header class="site-header">
+  <nav class="nav container" aria-label="Main">
+    <a class="brand" href="index.html">rucha<span>.py</span></a>
+    <div class="nav-links" id="navLinks"><a href="index.html">Home</a><a href="about.html">About</a><a href="projects.html" aria-current="page" class="active">Projects</a><a href="education.html">Education</a><a href="contact.html" class="nav-cta">Contact</a></div>
+    <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme">◐</button>
+    <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false">☰</button>
+  </nav>
+</header>
+
+<main id="main">
+  <section class="section container page-top" id="projects">
+    <div class="heading"><h2>Projects</h2><p>Academic and innovation work where I applied technology to real problems.</p></div>
+    <div class="project-list">
+      <article class="project">
+        <div class="pipeline" aria-hidden="true"><span>Upload</span><span>OCR</span><span>Evaluate</span><span>Result</span></div>
+        <div class="p-body">
+          <h3>AI Examiner</h3>
+          <p>A handwritten answer-sheet evaluation system that helps digitise assessment. It takes an uploaded sheet, extracts the text with OCR, evaluates the answers and generates a result.</p>
+          <ul class="pills"><li>Python</li><li>Flask</li><li>TrOCR / OCR</li><li>Machine learning</li></ul>
+          <details><summary>How it works</summary>
+            <ol><li>The student's answer sheet is uploaded as an image or PDF.</li><li>OCR converts the handwriting into text.</li><li>The text is compared against the expected answers.</li><li>Marks and a result summary are generated.</li></ol>
+          </details>
+          <a class="link" href="https://github.com/YOUR-GITHUB-USERNAME/ai-examiner" target="_blank" rel="noreferrer">View repository</a>
+        </div>
+      </article>
+      <article class="project">
+        <div class="pipeline" aria-hidden="true"><span>Detect</span><span>Locate</span><span>Map</span><span>Respond</span></div>
+        <div class="p-body">
+          <h3>Smart Disaster Response Drone</h3>
+          <p>An innovation project exploring how AI/ML, thermal imaging, GPS/GIS and IoT can help locate people and coordinate disaster-response efforts. Presented at Avishkar 2025 (zonal level).</p>
+          <ul class="pills"><li>AI / ML</li><li>Thermal imaging</li><li>GPS / GIS</li><li>IoT</li></ul>
+          <details><summary>How it works</summary>
+            <ol><li>A drone surveys the affected area.</li><li>Thermal imaging and AI help spot people.</li><li>GPS/GIS records their location on a map.</li><li>IoT links the data to response teams.</li></ol>
+          </details>
+          <a class="link" href="https://github.com/YOUR-GITHUB-USERNAME/disaster-drone" target="_blank" rel="noreferrer">View repository</a>
+        </div>
+      </article>
+    </div>
+  </section>
+  <section class="section alt" id="github">
+    <div class="container">
+      <div class="heading"><h2>Latest on GitHub</h2><p id="ghNote">Loading my public repositories…</p></div>
+      <div class="repo-grid" id="repos"></div>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="container"><span>© <span id="year"></span> Rucha Pande</span><a href="#home">Back to top</a></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
